@@ -1,6 +1,8 @@
 import { MetadataRoute } from "next";
 import { cultureBlock, notices } from "./lib/content";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://kethcompany.com";
   const now = new Date();
